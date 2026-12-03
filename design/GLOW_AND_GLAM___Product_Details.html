@@ -1,0 +1,386 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details — GLOW AND GLAM</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ef5294afdbee5ffa===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'soft-sage-green': '#8A9A78',
+        'soft-beige': '#E9DFD0',
+        'warm-cream': '#FAF8F2',
+        'deep-forest-green': '#26382D',
+        'muted-olive': '#B4BE9D',
+        'dusty-rose': '#D9B7AE',
+        'accent': '#D9B7AE',
+        'success': '#3D4B2F',
+        'warning': '#8C6239',
+        'light-primary': '#26382D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D7E8C2',
+        'light-on-primary-container': '#131F07',
+        'light-secondary': '#546345',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E9DFD0',
+        'light-on-secondary-container': '#26382D',
+        'light-tertiary': '#735851',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE8',
+        'light-on-tertiary-container': '#2A1711',
+        'light-surface': '#FAF8F2',
+        'light-on-surface': '#26382D',
+        'light-on-surface-variant': '#45483F',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F1EB',
+        'light-surface-container': '#E9DFD0',
+        'light-surface-container-high': '#E1E4D8',
+        'light-outline': '#75786E',
+        'light-outline-variant': '#C5C8BC',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@500;600;700&amp;family=Lato:wght@400;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface">
+
+    <!-- Announcement Bar -->
+    <div class="bg-light-primary text-light-on-primary py-2 px-4">
+      <div class="max-w-[1280px] mx-auto flex flex-wrap items-center justify-center gap-x-8 gap-y-1 text-center">
+        <span data-design-text-token="label-md" class="font-body text-label-md">Free Delivery on Orders Above Rs. 3,000</span>
+        <span class="hidden md:inline text-muted-olive" aria-hidden="true">|</span>
+        <span data-design-text-token="label-md" class="hidden md:inline font-body text-label-md">Easy WhatsApp Ordering</span>
+      </div>
+    </div>
+
+    <!-- Sticky Navbar -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-4 lg:px-page-margin h-16 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <a href="../shop/ShopAll.html" aria-label="Back to shop" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+          </a>
+          <a href="../home/Home.html" class="font-headline text-headline-sm text-light-on-surface tracking-tight">GLOW AND GLAM</a>
+        </div>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-6">
+          <a href="../home/Home.html" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary">Home</a>
+          <a href="../shop/ShopAll.html" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary">Shop All</a>
+          <a href="../shop/ShopAll.html?category=Skincare" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary">Skincare</a>
+          <a href="../shop/ShopAll.html?category=Makeup" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary">Makeup</a>
+          <a href="../shop/ShopAll.html?category=Haircare" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary">Haircare</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <a href="../cart/ShoppingCart.html#wishlist" aria-label="Wishlist" class="relative inline-flex h-10 w-10 items-center justify-center rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite</span>
+            <span id="navWishlistCount" class="absolute -top-1 -right-1 inline-flex h-5 min-w-[20px] items-center justify-center rounded-full bg-dusty-rose px-1 text-light-on-tertiary-container font-body text-label-sm tabular-nums">2</span>
+          </a>
+          <a href="../cart/ShoppingCart.html" aria-label="Shopping cart" class="relative inline-flex h-10 w-10 items-center justify-center rounded-full bg-light-primary text-light-on-primary hover:bg-light-secondary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+            <span id="navCartCount" class="absolute -top-1 -right-1 inline-flex h-5 min-w-[20px] items-center justify-center rounded-full bg-dusty-rose px-1 text-light-on-tertiary-container font-body text-label-sm tabular-nums">3</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1280px] w-full mx-auto px-4 lg:px-page-margin py-8 lg:py-12">
+      <!-- Breadcrumb -->
+      <nav aria-label="Breadcrumb" class="flex items-center gap-2 font-body text-body-md text-light-on-surface-variant mb-6">
+        <a href="../home/Home.html" class="hover:underline">Home</a>
+        <span>/</span>
+        <a href="../shop/ShopAll.html" class="hover:underline">Shop</a>
+        <span>/</span>
+        <span id="pdBreadcrumb" class="text-light-on-surface">Vitamin C Glow Serum</span>
+      </nav>
+
+      <!-- Main Product Detail Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
+        <!-- Image Gallery -->
+        <div class="lg:col-span-6 flex flex-col gap-4">
+          <div class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest">
+            <img id="pdMainImg" src="https://lh3.googleusercontent.com/aida/ALJJyrD8WO6wwj9lVC_kCdaMDf60jPX7lqIk7B-nCq-n5AdHyisDSWFbIkelx9EnA9jeKtdaUlPDPThFYQfgOx0XWWhmxxdzQx1fTf4Uik6HOzeNCOZtnCrCeAMt5zsvyCkVIR6Pwcc-e5hBKHc1WvoVvotgv1tK6bPNS0ZxzUfDAyEzJcxZbUR5-Emh-Oa0v3Vf2_DDChdZMOBsjE7q4vK7mw2tNpt96COpfH0O2jh3qnr5wlq-piFbx1uZ02U9lCmT" alt="Vitamin C Glow Serum" class="w-full h-[380px] lg:h-[480px] object-cover" data-stitch-original-src="523f6da4adbce1ea===../../images/prod_vitamin_c_serum.jpg">
+          </div>
+          <div class="grid grid-cols-4 gap-3">
+            <button type="button" class="thumb-btn rounded-md overflow-hidden border-2 border-light-primary"><img src="https://lh3.googleusercontent.com/aida/ALJJyrD8WO6wwj9lVC_kCdaMDf60jPX7lqIk7B-nCq-n5AdHyisDSWFbIkelx9EnA9jeKtdaUlPDPThFYQfgOx0XWWhmxxdzQx1fTf4Uik6HOzeNCOZtnCrCeAMt5zsvyCkVIR6Pwcc-e5hBKHc1WvoVvotgv1tK6bPNS0ZxzUfDAyEzJcxZbUR5-Emh-Oa0v3Vf2_DDChdZMOBsjE7q4vK7mw2tNpt96COpfH0O2jh3qnr5wlq-piFbx1uZ02U9lCmT" alt="Serum front" class="w-full h-20 object-cover" data-stitch-original-src="523f6da4adbce1ea===../../images/prod_vitamin_c_serum.jpg"></button>
+            <button type="button" class="thumb-btn rounded-md overflow-hidden border border-light-outline-variant"><img src="https://lh3.googleusercontent.com/aida/ALJJyrD5ClmLBrKxD_6-eBFy8kNnI3JCwjJ6i5UQloy-FMr5eMnRCBEA5ujqiozl9rKBfyDAndWBS8yiuwpTwoFMQNdBPsoj6KkxzpVJNrijs81R0h1lj7wqh3p6P1N3vLO6Inz1r35ScJTAbtg3cF-4vJP9-TcdUfAErotxDFNWmkl3hHvD7qotEOwyn8wXBFK_ZdXaOhpeXGMFaW5H011VVi59M2WMQWP08pBLfOqdrXbzj4XFHISyDedDNu19DJDjWg" alt="Routine pair" class="w-full h-20 object-cover" data-stitch-original-src="6f10bd992e1568d4===../../images/prod_hydrating_cream.jpg"></button>
+            <button type="button" class="thumb-btn rounded-md overflow-hidden border border-light-outline-variant"><img src="https://lh3.googleusercontent.com/aida/ALJJyrBuRqArmd-fuI7Jd0aPyMDFVWZWBRgMrgiIxwtPNcLS1Ogus20o3CTzIT4KDEbrjej2dfdpVMkQG_4TB_0UKQ0AdeotdyRH73dPH1cbj-IGCz4cuC0l5VjavzQFA24sGErWUgxdnq4fOysWhSfC4OeRarBMkVesEQaC-Hrrz7nxk0uSDmKWoV6uSZqQN3iTezkl6ZAxDyjZdFkG1ISoM0YOy2WFQxoJ7RWvJoVABmDwyWfCN_UE8onq_vQ" alt="Botanical mist" class="w-full h-20 object-cover" data-stitch-original-src="0dba8b7c9102cf77===../../images/prod_rose_toner.jpg"></button>
+            <button type="button" class="thumb-btn rounded-md overflow-hidden border border-light-outline-variant"><img src="https://lh3.googleusercontent.com/aida/ALJJyrChZ0IXgqDvNuKXbsO3nOjIeh2DA7oj5e8Hsd3qifHPSw_bdQrSfld8sW9TkpPfGcA_xutgU1ALaUsYJxNv0BQXZBK_n0u30R88MoZMYMOww3HFUZXfKqOI4NhqCUORXNPl9wqjRi9ORVY3OqZ2_HXKYL2ZbCaE78tPV1yPPTpsBM7foNv0w5vMfjZxhkKTPRShT3Br6EfiiysHv7DnV2UwB__jlZIf00v89RbzLEHkJKFlRGqBr8iYYa0lQoTQ" alt="Editorial flatlay" class="w-full h-20 object-cover" data-stitch-original-src="f7e4c44a0f58c6ac===../../images/hero_glow_editorial.jpg"></button>
+          </div>
+        </div>
+
+        <!-- Product Info & Actions -->
+        <div class="lg:col-span-6 flex flex-col gap-5">
+          <div class="flex flex-wrap items-center gap-2">
+            <span id="pdBrand" class="font-body text-label-md text-light-secondary uppercase">Glow And Glam</span>
+            <span class="inline-flex items-center rounded-full bg-light-primary-container px-3 py-0.5 text-light-on-primary-container font-body text-label-sm">In Stock (24 Available)</span>
+            <span id="pdDiscountBadge" class="inline-flex items-center rounded-full bg-light-tertiary-container px-3 py-0.5 text-light-on-tertiary-container font-body text-label-sm">Save 17%</span>
+          </div>
+
+          <h1 id="pdTitle" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Vitamin C Glow Serum</h1>
+
+          <div class="flex items-center gap-2">
+            <div class="flex items-center gap-0.5 text-light-secondary">
+              <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+            </div>
+            <span id="pdRating" class="font-body text-body-md text-light-on-surface-variant tabular-nums">4.9 (142 verified reviews)</span>
+          </div>
+
+          <div class="flex items-baseline gap-3 tabular-nums py-2 border-y border-light-outline-variant">
+            <span id="pdPrice" class="font-headline text-headline-lg text-light-on-surface">Rs. 2,450</span>
+            <span id="pdOldPrice" class="font-body text-body-lg text-light-on-surface-variant line-through">Rs. 2,950</span>
+          </div>
+
+          <p id="pdDesc" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            A fast-absorbing 15% Vitamin C &amp; Kakadu plum brightening serum formulated to fade dark spots, boost collagen, and leave skin visibly radiant without stickiness.
+          </p>
+
+          <!-- Quantity + Action Buttons -->
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <div class="inline-flex items-center rounded-full border border-light-outline-variant bg-light-surface-container-lowest">
+              <button id="qtyMinus" type="button" aria-label="Decrease quantity" class="h-11 w-11 inline-flex items-center justify-center text-light-on-surface hover:bg-light-surface-container rounded-l-full">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">remove</span>
+              </button>
+              <span id="qtyValue" class="w-10 text-center font-body text-title-md tabular-nums">1</span>
+              <button id="qtyPlus" type="button" aria-label="Increase quantity" class="h-11 w-11 inline-flex items-center justify-center text-light-on-surface hover:bg-light-surface-container rounded-r-full">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+              </button>
+            </div>
+
+            <button id="addCartBtn" type="button" class="flex-1 min-w-[180px] inline-flex items-center justify-center gap-2 rounded-full bg-light-primary px-6 py-3 text-light-on-primary font-body text-label-lg hover:bg-light-secondary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+              <span>Add to Cart</span>
+            </button>
+
+            <button id="buyNowBtn" type="button" class="inline-flex items-center justify-center gap-2 rounded-full border border-light-primary bg-transparent px-6 py-3 text-light-primary font-body text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+              <span>Buy Now</span>
+            </button>
+
+            <button id="wishlistBtn" type="button" aria-label="Add to wishlist" class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container">
+              <span id="wishlistIcon" class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite</span>
+            </button>
+          </div>
+
+          <!-- Ingredients & How To Use -->
+          <div class="mt-4 flex flex-col gap-4 rounded-md bg-light-surface-container-low border border-light-outline-variant p-5">
+            <div>
+              <h2 class="font-body text-title-md text-light-on-surface mb-1">Key Ingredients</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">Aqua, 15% L-Ascorbic Acid (Vitamin C), Sodium Hyaluronate, Kakadu Plum Extract, Niacinamide, Vitamin E, Green Tea Leaf Extract.</p>
+            </div>
+            <div class="border-t border-light-outline-variant pt-3">
+              <h2 class="font-body text-title-md text-light-on-surface mb-1">How to Use</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">Apply 3–4 drops onto clean, dry skin every morning before moisturizer and Botanical Sunscreen SPF 50.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Related Products -->
+      <section class="mt-16 pt-12 border-t border-light-outline-variant">
+        <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface mb-6">Complete Your Glow Routine</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <a href="ProductDetails.html?id=gg-02" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col hover:shadow-md transition-shadow">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD5ClmLBrKxD_6-eBFy8kNnI3JCwjJ6i5UQloy-FMr5eMnRCBEA5ujqiozl9rKBfyDAndWBS8yiuwpTwoFMQNdBPsoj6KkxzpVJNrijs81R0h1lj7wqh3p6P1N3vLO6Inz1r35ScJTAbtg3cF-4vJP9-TcdUfAErotxDFNWmkl3hHvD7qotEOwyn8wXBFK_ZdXaOhpeXGMFaW5H011VVi59M2WMQWP08pBLfOqdrXbzj4XFHISyDedDNu19DJDjWg" alt="Hyaluronic Dew Moisturizer" class="w-full h-48 object-cover" data-stitch-original-src="6f10bd992e1568d4===../../images/prod_hydrating_cream.jpg">
+            <div class="p-4">
+              <span class="font-body text-label-sm text-light-secondary uppercase">Skincare</span>
+              <h3 class="font-body text-title-md text-light-on-surface mt-1">Hyaluronic Dew Moisturizer</h3>
+              <p class="font-body text-title-md text-light-on-surface mt-2 tabular-nums">Rs. 2,300</p>
+            </div>
+          </a>
+          <a href="ProductDetails.html?id=gg-03" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col hover:shadow-md transition-shadow">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBuRqArmd-fuI7Jd0aPyMDFVWZWBRgMrgiIxwtPNcLS1Ogus20o3CTzIT4KDEbrjej2dfdpVMkQG_4TB_0UKQ0AdeotdyRH73dPH1cbj-IGCz4cuC0l5VjavzQFA24sGErWUgxdnq4fOysWhSfC4OeRarBMkVesEQaC-Hrrz7nxk0uSDmKWoV6uSZqQN3iTezkl6ZAxDyjZdFkG1ISoM0YOy2WFQxoJ7RWvJoVABmDwyWfCN_UE8onq_vQ" alt="Damask Rose Water Toner" class="w-full h-48 object-cover" data-stitch-original-src="0dba8b7c9102cf77===../../images/prod_rose_toner.jpg">
+            <div class="p-4">
+              <span class="font-body text-label-sm text-light-secondary uppercase">Skincare</span>
+              <h3 class="font-body text-title-md text-light-on-surface mt-1">Damask Rose Water Toner</h3>
+              <p class="font-body text-title-md text-light-on-surface mt-2 tabular-nums">Rs. 2,000</p>
+            </div>
+          </a>
+          <a href="ProductDetails.html?id=gg-04" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col hover:shadow-md transition-shadow">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA_0yAM5DZkijGOUPNiE4lHx9JUZC4pRveGjdgsWuYVLnFHGxMEcSM3pzGtwi9PT-AqQ0g1hZPdxketsIbcnaoTvDLrh0hkoVv09pQCJwyDzgileVWIoFN9pRjKIzxjN6268xQjqlcL8s-_xOvdsGGQyIMY4ZXyKNH44k_dwzJeGLVTygXOh1yBaeSEmDlSy21utpvaf45dUc0Ac2bGqYCKCc68XkO4G0Uamq7V_MiU9kuGhR5Bej0mZ6OKaLBqNA" alt="Botanical Sunscreen SPF 50" class="w-full h-48 object-cover" data-stitch-original-src="4be0003f02f0c1c0===../../images/prod_sunscreen_spf50.jpg">
+            <div class="p-4">
+              <span class="font-body text-label-sm text-light-secondary uppercase">Skincare</span>
+              <h3 class="font-body text-title-md text-light-on-surface mt-1">Botanical Sunscreen SPF 50</h3>
+              <p class="font-body text-title-md text-light-on-surface mt-2 tabular-nums">Rs. 2,500</p>
+            </div>
+          </a>
+          <a href="ProductDetails.html?id=gg-05" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col hover:shadow-md transition-shadow">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB_ud2mJ341SUPcDcRpxQDBftSnP2_kT8okZL1aEV2VBO6DUGg9ltYyOQle3ZRVl_YNk9lQH_Oc9ngUYYoH0q12zNmStAW8pWhBLwJzwUirZaI5cITKnvkUVrSNU6VsWN_u6QwAh_1lKCGEnHu2KrNb0hC6BagR2ZASyaQXQWN5ttG1ppg69hzRW4wreSOagJTj6uGPM_jYozEMev3SFR_3IDqigl_vUXEKsdVLDCLsyUv34Q9qWc2TJ09xISeo" alt="Velvet Matte Lipstick" class="w-full h-48 object-cover" data-stitch-original-src="f70387c28b863297===../../images/prod_matte_lipstick.jpg">
+            <div class="p-4">
+              <span class="font-body text-label-sm text-light-secondary uppercase">Makeup</span>
+              <h3 class="font-body text-title-md text-light-on-surface mt-1">Velvet Matte Lipstick</h3>
+              <p class="font-body text-title-md text-light-on-surface mt-2 tabular-nums">Rs. 2,100</p>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-light-primary text-light-on-primary border-t border-light-outline-variant mt-12">
+      <div class="max-w-[1280px] mx-auto px-4 lg:px-page-margin py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <span class="font-headline text-headline-sm">GLOW AND GLAM — Glow Naturally. Shine Beautifully.</span>
+        <div class="flex items-center gap-4 font-body text-body-md text-light-primary-container">
+          <a href="mailto:raheelarani686@gmail.com" class="hover:underline">raheelarani686@gmail.com</a>
+          <span>|</span>
+          <a href="https://wa.me/923098205388" target="_blank" rel="noopener noreferrer" class="hover:underline">WhatsApp: 03098205388</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-50 rounded-full bg-light-primary text-light-on-primary px-5 py-3 shadow-md font-body text-label-lg" role="status"></div>
+
+  <script data-stitch-original-script="523f6da4adbce1ea===../../images/prod_vitamin_c_serum.jpg|||6f10bd992e1568d4===../../images/prod_hydrating_cream.jpg|||0dba8b7c9102cf77===../../images/prod_rose_toner.jpg|||4be0003f02f0c1c0===../../images/prod_sunscreen_spf50.jpg|||f70387c28b863297===../../images/prod_matte_lipstick.jpg">
+    (function () {
+      const PRODUCTS = {
+        'gg-01': { id: 'gg-01', name: 'Vitamin C Glow Serum', price: 2450, oldPrice: 2950, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD8WO6wwj9lVC_kCdaMDf60jPX7lqIk7B-nCq-n5AdHyisDSWFbIkelx9EnA9jeKtdaUlPDPThFYQfgOx0XWWhmxxdzQx1fTf4Uik6HOzeNCOZtnCrCeAMt5zsvyCkVIR6Pwcc-e5hBKHc1WvoVvotgv1tK6bPNS0ZxzUfDAyEzJcxZbUR5-Emh-Oa0v3Vf2_DDChdZMOBsjE7q4vK7mw2tNpt96COpfH0O2jh3qnr5wlq-piFbx1uZ02U9lCmT', desc: 'A fast-absorbing 15% Vitamin C & Kakadu plum brightening serum formulated to fade dark spots and boost radiance.' },
+        'gg-02': { id: 'gg-02', name: 'Hyaluronic Dew Moisturizer', price: 2300, oldPrice: 2700, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD5ClmLBrKxD_6-eBFy8kNnI3JCwjJ6i5UQloy-FMr5eMnRCBEA5ujqiozl9rKBfyDAndWBS8yiuwpTwoFMQNdBPsoj6KkxzpVJNrijs81R0h1lj7wqh3p6P1N3vLO6Inz1r35ScJTAbtg3cF-4vJP9-TcdUfAErotxDFNWmkl3hHvD7qotEOwyn8wXBFK_ZdXaOhpeXGMFaW5H011VVi59M2WMQWP08pBLfOqdrXbzj4XFHISyDedDNu19DJDjWg', desc: 'Lightweight daily hydration cream with multi-weight hyaluronic acid for plump, dewy skin.' },
+        'gg-03': { id: 'gg-03', name: 'Damask Rose Water Toner', price: 2000, oldPrice: null, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBuRqArmd-fuI7Jd0aPyMDFVWZWBRgMrgiIxwtPNcLS1Ogus20o3CTzIT4KDEbrjej2dfdpVMkQG_4TB_0UKQ0AdeotdyRH73dPH1cbj-IGCz4cuC0l5VjavzQFA24sGErWUgxdnq4fOysWhSfC4OeRarBMkVesEQaC-Hrrz7nxk0uSDmKWoV6uSZqQN3iTezkl6ZAxDyjZdFkG1ISoM0YOy2WFQxoJ7RWvJoVABmDwyWfCN_UE8onq_vQ', desc: 'Alcohol-free botanical mist to soothe, balance pH, and refresh skin throughout the day.' },
+        'gg-04': { id: 'gg-04', name: 'Botanical Sunscreen SPF 50', price: 2500, oldPrice: 2900, img: 'https://lh3.googleusercontent.com/aida/ALJJyrA_0yAM5DZkijGOUPNiE4lHx9JUZC4pRveGjdgsWuYVLnFHGxMEcSM3pzGtwi9PT-AqQ0g1hZPdxketsIbcnaoTvDLrh0hkoVv09pQCJwyDzgileVWIoFN9pRjKIzxjN6268xQjqlcL8s-_xOvdsGGQyIMY4ZXyKNH44k_dwzJeGLVTygXOh1yBaeSEmDlSy21utpvaf45dUc0Ac2bGqYCKCc68XkO4G0Uamq7V_MiU9kuGhR5Bej0mZ6OKaLBqNA', desc: 'Broad-spectrum PA++++ daily sun protection with zero white cast.' },
+        'gg-05': { id: 'gg-05', name: 'Velvet Matte Lipstick — Dusty Rose', price: 2100, oldPrice: 2500, img: 'https://lh3.googleusercontent.com/aida/ALJJyrB_ud2mJ341SUPcDcRpxQDBftSnP2_kT8okZL1aEV2VBO6DUGg9ltYyOQle3ZRVl_YNk9lQH_Oc9ngUYYoH0q12zNmStAW8pWhBLwJzwUirZaI5cITKnvkUVrSNU6VsWN_u6QwAh_1lKCGEnHu2KrNb0hC6BagR2ZASyaQXQWN5ttG1ppg69hzRW4wreSOagJTj6uGPM_jYozEMev3SFR_3IDqigl_vUXEKsdVLDCLsyUv34Q9qWc2TJ09xISeo', desc: 'Creamy, non-drying matte pigment enriched with vitamin E and shea butter.' }
+      };
+
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get('id') || 'gg-01';
+      const product = PRODUCTS[id] || PRODUCTS['gg-01'];
+
+      document.getElementById('pdBreadcrumb').textContent = product.name;
+      document.getElementById('pdTitle').textContent = product.name;
+      document.getElementById('pdPrice').textContent = 'Rs. ' + product.price.toLocaleString();
+      document.getElementById('pdOldPrice').textContent = product.oldPrice ? 'Rs. ' + product.oldPrice.toLocaleString() : '';
+      document.getElementById('pdDesc').textContent = product.desc;
+      document.getElementById('pdMainImg').src = product.img;
+
+      function safeRead(key, fallback) { try { const r = localStorage.getItem(key); return r ? JSON.parse(r) : fallback; } catch (e) { return fallback; } }
+      function safeWrite(key, val) { try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {} }
+
+      let cart = safeRead('gg_cart', []);
+      let wishlist = safeRead('gg_wishlist', []);
+      let qty = 1;
+
+      function updateUI() {
+        document.getElementById('qtyValue').textContent = qty;
+        document.getElementById('navCartCount').textContent = cart.reduce((s, x) => s + (x.qty || 1), 0);
+        document.getElementById('navWishlistCount').textContent = wishlist.length;
+        document.getElementById('wishlistIcon').style.fontVariationSettings = "'FILL' " + (wishlist.includes(product.id) ? 1 : 0);
+      }
+
+      function showToast(msg) {
+        const t = document.getElementById('toast');
+        t.textContent = msg;
+        t.classList.remove('hidden');
+        clearTimeout(window.__ggToastTimer);
+        window.__ggToastTimer = setTimeout(() => t.classList.add('hidden'), 2200);
+      }
+
+      document.querySelectorAll('.thumb-btn').forEach(btn => {
+        btn.onclick = () => {
+          document.getElementById('pdMainImg').src = btn.querySelector('img').src;
+        };
+      });
+
+      document.getElementById('qtyMinus').onclick = () => { if (qty > 1) { qty--; updateUI(); } };
+      document.getElementById('qtyPlus').onclick = () => { qty++; updateUI(); };
+
+      function addCurrentToCart() {
+        const existing = cart.find(x => x.id === product.id);
+        if (existing) existing.qty += qty;
+        else cart.push({ id: product.id, name: product.name, price: product.price, qty: qty, img: product.img });
+        safeWrite('gg_cart', cart);
+        updateUI();
+      }
+
+      document.getElementById('addCartBtn').onclick = () => {
+        addCurrentToCart();
+        showToast('Added ' + qty + 'x ' + product.name + ' to cart');
+      };
+
+      document.getElementById('buyNowBtn').onclick = () => {
+        addCurrentToCart();
+        window.location.href = '../checkout/Checkout.html';
+      };
+
+      document.getElementById('wishlistBtn').onclick = () => {
+        if (wishlist.includes(product.id)) wishlist = wishlist.filter(x => x !== product.id);
+        else wishlist.push(product.id);
+        safeWrite('gg_wishlist', wishlist);
+        updateUI();
+        showToast(wishlist.includes(product.id) ? 'Saved to wishlist' : 'Removed from wishlist');
+      };
+
+      updateUI();
+    })();
+  </script>
+
+
+</body></html>

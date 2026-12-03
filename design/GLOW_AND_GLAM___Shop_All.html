@@ -1,0 +1,484 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop All — GLOW AND GLAM</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ef5294afdbee5ffa===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'soft-sage-green': '#8A9A78',
+        'soft-beige': '#E9DFD0',
+        'warm-cream': '#FAF8F2',
+        'deep-forest-green': '#26382D',
+        'muted-olive': '#B4BE9D',
+        'dusty-rose': '#D9B7AE',
+        'accent': '#D9B7AE',
+        'success': '#3D4B2F',
+        'warning': '#8C6239',
+        'light-primary': '#26382D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D7E8C2',
+        'light-on-primary-container': '#131F07',
+        'light-secondary': '#546345',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E9DFD0',
+        'light-on-secondary-container': '#26382D',
+        'light-tertiary': '#735851',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE8',
+        'light-on-tertiary-container': '#2A1711',
+        'light-surface': '#FAF8F2',
+        'light-on-surface': '#26382D',
+        'light-on-surface-variant': '#45483F',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F1EB',
+        'light-surface-container': '#E9DFD0',
+        'light-surface-container-high': '#E1E4D8',
+        'light-outline': '#75786E',
+        'light-outline-variant': '#C5C8BC',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@500;600;700&amp;family=Lato:wght@400;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface">
+
+    <!-- Announcement Bar -->
+    <div class="bg-light-primary text-light-on-primary py-2 px-4">
+      <div class="max-w-[1280px] mx-auto flex flex-wrap items-center justify-center gap-x-8 gap-y-1 text-center">
+        <span data-design-text-token="label-md" class="font-body text-label-md">Free Delivery on Orders Above Rs. 3,000</span>
+        <span class="hidden md:inline text-muted-olive" aria-hidden="true">|</span>
+        <span data-design-text-token="label-md" class="hidden md:inline font-body text-label-md">Discover Your Everyday Beauty Essentials</span>
+      </div>
+    </div>
+
+    <!-- Sticky Navbar -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-4 lg:px-page-margin h-16 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <button id="mobileMenuBtn" type="button" aria-label="Open menu" class="lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-full border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+          <a href="../home/Home.html" class="font-headline text-headline-sm text-light-on-surface tracking-tight">GLOW AND GLAM</a>
+        </div>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-6">
+          <a href="../home/Home.html" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary">Home</a>
+          <a href="ShopAll.html" class="font-body text-label-lg text-light-primary border-b-2 border-light-primary pb-0.5">Shop All</a>
+          <a href="ShopAll.html?category=Skincare" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary">Skincare</a>
+          <a href="ShopAll.html?category=Makeup" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary">Makeup</a>
+          <a href="ShopAll.html?category=Haircare" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary">Haircare</a>
+          <a href="ShopAll.html?category=Body+Care" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary">Body Care</a>
+          <a href="ShopAll.html?category=Fragrance" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary">Fragrance</a>
+          <a href="../home/Home.html#about-section" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary">About Us</a>
+          <a href="../home/Home.html#contact-section" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <a href="../cart/ShoppingCart.html#wishlist" aria-label="Wishlist" class="relative inline-flex h-10 w-10 items-center justify-center rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite</span>
+            <span id="navWishlistCount" class="absolute -top-1 -right-1 inline-flex h-5 min-w-[20px] items-center justify-center rounded-full bg-dusty-rose px-1 text-light-on-tertiary-container font-body text-label-sm tabular-nums">2</span>
+          </a>
+          <a href="../cart/ShoppingCart.html" aria-label="Shopping cart" class="relative inline-flex h-10 w-10 items-center justify-center rounded-full bg-light-primary text-light-on-primary hover:bg-light-secondary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+            <span id="navCartCount" class="absolute -top-1 -right-1 inline-flex h-5 min-w-[20px] items-center justify-center rounded-full bg-dusty-rose px-1 text-light-on-tertiary-container font-body text-label-sm tabular-nums">3</span>
+          </a>
+        </div>
+      </div>
+
+      <div id="mobileMenuPanel" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface px-4 py-4">
+        <nav class="flex flex-col gap-3">
+          <a href="../home/Home.html" class="font-body text-label-lg text-light-on-surface">Home</a>
+          <a href="ShopAll.html" class="font-body text-label-lg text-light-primary">Shop All</a>
+          <a href="../cart/ShoppingCart.html" class="font-body text-label-lg text-light-on-surface">Cart &amp; Wishlist</a>
+          <a href="../checkout/Checkout.html" class="font-body text-label-lg text-light-on-surface">Checkout</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1280px] w-full mx-auto px-4 lg:px-page-margin py-8 lg:py-12">
+      <!-- Page Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 border-b border-light-outline-variant mb-8">
+        <div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Shop All Beauty Essentials</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">50+ affordable skincare, makeup, haircare, body care &amp; fragrance favorites starting from Rs. 2,000.</p>
+        </div>
+        <div class="flex items-center gap-3">
+          <span id="productCountIndicator" class="font-body text-label-lg text-light-secondary tabular-nums">Showing 12 of 52 products</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <!-- Filters Sidebar -->
+        <aside class="lg:col-span-3 flex flex-col gap-6 rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-5 self-start">
+          <div class="flex items-center justify-between">
+            <h2 class="font-body text-title-lg text-light-on-surface">Filters</h2>
+            <button id="clearFiltersBtn" type="button" class="font-body text-label-md text-light-secondary hover:underline">Clear All</button>
+          </div>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-body text-label-md text-light-on-surface">Search Catalog</span>
+            <div class="relative flex items-center">
+              <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-[18px] text-light-outline">search</span>
+              <input id="searchInput" type="search" placeholder="Name, category, brand..." class="w-full rounded border border-light-outline-variant bg-light-surface pl-9 pr-3 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+          </label>
+
+          <div class="flex flex-col gap-2">
+            <span class="font-body text-label-md text-light-on-surface">Category</span>
+            <select id="categoryFilter" aria-label="Filter by category" class="rounded border border-light-outline-variant bg-light-surface px-3 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary">
+              <option value="All">All Categories (52)</option>
+              <option value="Skincare">Skincare</option>
+              <option value="Makeup">Makeup</option>
+              <option value="Haircare">Haircare</option>
+              <option value="Body Care">Body Care</option>
+              <option value="Fragrance">Fragrance</option>
+              <option value="Beauty Accessories">Beauty Accessories</option>
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-2">
+            <span class="font-body text-label-md text-light-on-surface">Price Range (PKR)</span>
+            <select id="priceFilter" aria-label="Filter by price range" class="rounded border border-light-outline-variant bg-light-surface px-3 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary">
+              <option value="all">All Prices (Rs. 2,000 – 5,000)</option>
+              <option value="under-2500">Rs. 2,000 – Rs. 2,500</option>
+              <option value="2500-3500">Rs. 2,500 – Rs. 3,500</option>
+              <option value="over-3500">Rs. 3,500 – Rs. 5,000</option>
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-2">
+            <span class="font-body text-label-md text-light-on-surface">Minimum Rating</span>
+            <select id="ratingFilter" aria-label="Filter by rating" class="rounded border border-light-outline-variant bg-light-surface px-3 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary">
+              <option value="0">All Ratings</option>
+              <option value="4.8">4.8 Stars &amp; Above</option>
+              <option value="4.5">4.5 Stars &amp; Above</option>
+            </select>
+          </div>
+
+          <label class="flex items-center gap-2 cursor-pointer">
+            <input id="inStockOnly" type="checkbox" class="rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+            <span class="font-body text-body-md text-light-on-surface">In Stock Only</span>
+          </label>
+        </aside>
+
+        <!-- Product Grid & Sort -->
+        <div class="lg:col-span-9 flex flex-col gap-6">
+          <div class="flex flex-wrap items-center justify-between gap-4 bg-light-surface-container-low rounded-md px-4 py-3 border border-light-outline-variant">
+            <span id="activeFilterLabel" class="font-body text-body-md text-light-on-surface-variant">All Products</span>
+            <div class="flex items-center gap-2">
+              <label for="sortSelect" class="font-body text-label-md text-light-on-surface">Sort by:</label>
+              <select id="sortSelect" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-1.5 font-body text-body-md text-light-on-surface focus:border-light-primary">
+                <option value="popular">Popularity</option>
+                <option value="newest">Newest</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="catalogGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch"></div>
+
+          <div id="emptyState" class="hidden rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-12 text-center flex flex-col items-center gap-3">
+            <span class="material-symbols-outlined text-[40px] text-light-outline" aria-hidden="true">search_off</span>
+            <h3 class="font-headline text-headline-md text-light-on-surface">No products matched your filters</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Try clearing your search or choosing another category.</p>
+            <button id="emptyClearBtn" type="button" class="mt-2 rounded-full bg-light-primary px-6 py-2.5 text-light-on-primary font-body text-label-lg">Reset Filters</button>
+          </div>
+
+          <div id="loadMoreWrap" class="flex justify-center pt-4">
+            <button id="loadMoreBtn" type="button" class="rounded-full border border-light-primary px-8 py-3 text-light-primary font-body text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+              Load More Products
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-primary text-light-on-primary border-t border-light-outline-variant mt-12">
+      <div class="max-w-[1280px] mx-auto px-4 lg:px-page-margin py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <span class="font-headline text-headline-sm">GLOW AND GLAM — Glow Naturally. Shine Beautifully.</span>
+        <div class="flex items-center gap-4 font-body text-body-md text-light-primary-container">
+          <a href="mailto:raheelarani686@gmail.com" class="hover:underline">raheelarani686@gmail.com</a>
+          <span>|</span>
+          <a href="https://wa.me/923098205388" target="_blank" rel="noopener noreferrer" class="hover:underline">WhatsApp: 03098205388</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-50 rounded-full bg-light-primary text-light-on-primary px-5 py-3 shadow-md font-body text-label-lg" role="status"></div>
+
+  <script data-stitch-original-script="523f6da4adbce1ea===../../images/prod_vitamin_c_serum.jpg|||6f10bd992e1568d4===../../images/prod_hydrating_cream.jpg|||0dba8b7c9102cf77===../../images/prod_rose_toner.jpg|||4be0003f02f0c1c0===../../images/prod_sunscreen_spf50.jpg|||f70387c28b863297===../../images/prod_matte_lipstick.jpg|||978122bb2f868330===../../images/prod_liquid_foundation.jpg|||54a00c84cf2c15d3===../../images/prod_eyeshadow_palette.jpg|||80049f9f916070e2===../../images/prod_hair_serum.jpg|||e189baf46c2fd80e===../../images/prod_body_butter.jpg|||e189baf46c2fd80e===../../images/prod_body_butter.jpg|||0dba8b7c9102cf77===../../images/prod_rose_toner.jpg|||eb4c9087df08d9fa===../../images/prod_floral_perfume.jpg|||821ca302813bcac1===../../images/prod_makeup_brushes.jpg|||523f6da4adbce1ea===../../images/prod_vitamin_c_serum.jpg">
+    (function () {
+      const IMGS = {
+        Skincare: ['https://lh3.googleusercontent.com/aida/ALJJyrD8WO6wwj9lVC_kCdaMDf60jPX7lqIk7B-nCq-n5AdHyisDSWFbIkelx9EnA9jeKtdaUlPDPThFYQfgOx0XWWhmxxdzQx1fTf4Uik6HOzeNCOZtnCrCeAMt5zsvyCkVIR6Pwcc-e5hBKHc1WvoVvotgv1tK6bPNS0ZxzUfDAyEzJcxZbUR5-Emh-Oa0v3Vf2_DDChdZMOBsjE7q4vK7mw2tNpt96COpfH0O2jh3qnr5wlq-piFbx1uZ02U9lCmT', 'https://lh3.googleusercontent.com/aida/ALJJyrD5ClmLBrKxD_6-eBFy8kNnI3JCwjJ6i5UQloy-FMr5eMnRCBEA5ujqiozl9rKBfyDAndWBS8yiuwpTwoFMQNdBPsoj6KkxzpVJNrijs81R0h1lj7wqh3p6P1N3vLO6Inz1r35ScJTAbtg3cF-4vJP9-TcdUfAErotxDFNWmkl3hHvD7qotEOwyn8wXBFK_ZdXaOhpeXGMFaW5H011VVi59M2WMQWP08pBLfOqdrXbzj4XFHISyDedDNu19DJDjWg', 'https://lh3.googleusercontent.com/aida/ALJJyrBuRqArmd-fuI7Jd0aPyMDFVWZWBRgMrgiIxwtPNcLS1Ogus20o3CTzIT4KDEbrjej2dfdpVMkQG_4TB_0UKQ0AdeotdyRH73dPH1cbj-IGCz4cuC0l5VjavzQFA24sGErWUgxdnq4fOysWhSfC4OeRarBMkVesEQaC-Hrrz7nxk0uSDmKWoV6uSZqQN3iTezkl6ZAxDyjZdFkG1ISoM0YOy2WFQxoJ7RWvJoVABmDwyWfCN_UE8onq_vQ', 'https://lh3.googleusercontent.com/aida/ALJJyrA_0yAM5DZkijGOUPNiE4lHx9JUZC4pRveGjdgsWuYVLnFHGxMEcSM3pzGtwi9PT-AqQ0g1hZPdxketsIbcnaoTvDLrh0hkoVv09pQCJwyDzgileVWIoFN9pRjKIzxjN6268xQjqlcL8s-_xOvdsGGQyIMY4ZXyKNH44k_dwzJeGLVTygXOh1yBaeSEmDlSy21utpvaf45dUc0Ac2bGqYCKCc68XkO4G0Uamq7V_MiU9kuGhR5Bej0mZ6OKaLBqNA'],
+        Makeup: ['https://lh3.googleusercontent.com/aida/ALJJyrB_ud2mJ341SUPcDcRpxQDBftSnP2_kT8okZL1aEV2VBO6DUGg9ltYyOQle3ZRVl_YNk9lQH_Oc9ngUYYoH0q12zNmStAW8pWhBLwJzwUirZaI5cITKnvkUVrSNU6VsWN_u6QwAh_1lKCGEnHu2KrNb0hC6BagR2ZASyaQXQWN5ttG1ppg69hzRW4wreSOagJTj6uGPM_jYozEMev3SFR_3IDqigl_vUXEKsdVLDCLsyUv34Q9qWc2TJ09xISeo', 'https://lh3.googleusercontent.com/aida/ALJJyrCtbuEQvAk0SNaL-LGwCDTvngxUAr155xPeC-LM6RhZVJk5c-l7jskg_jihnnbHIF-iaKBXtuWKEGoL_YKOAQmoRbCxle7tmB_5TNlG97SMNFSe6Cay58UVHFNMU8gxIWgjSHYOEFQZv9SfspKLM1MMwWZiEhYJI2-JGaDjJVXeKy-K7I0xTexcqONd8DvEAGzT0P3YE-KAQdudEFH9u_hxhwuztjt_dZUf45Ai3cK_HkqhpO6Qm7YbirS1_HBZ1rb-', 'https://lh3.googleusercontent.com/aida/ALJJyrCiDrKBl-jmqjouyJsbUxdbuEqaZw4Ya9JVpXaj-wl0rcMc0tfoq0h0F-8BKtKbtIuX-Aw79yiIKrR0-h2Ob10sGa6-xwtbEavspRLriydC7gx_xpHc7pYNUUm7bY7PI3plVXwu3vAU9pr2KpojFg9jbl6t4wAqZquxyKdlBGyx_q_TW9XdCn7UPKX206QMqkaqqGBz5Jb4vMD2bPaIz75P7B_JoQEk8jZJuGmgDuTh2tQQxnzBFDuFPgcvoigjvezK'],
+        Haircare: ['https://lh3.googleusercontent.com/aida/ALJJyrBQkFHvwBk7mCMjUw1oAImnAS2cHLpH1nz7dnGjCKrwyj3B5DCTYblDKTqQoWoaZF9uaI3TN7z3VjLPuzKoVXRSAN3wLWsXphQLhqqAdj6Up2j9ZI7C5lGuihnKeojSMTbQ1ozSUkTo5fuJnjO11e7HndKItP85G8FMiYUtkvnJ5qWqLHETaHv3roBalpKCmY8ZF0UVpMeXBhn9XePjTxHzpBBFMjlqoje71OUZSMAJ14ge6pnjxORMh6U', 'https://lh3.googleusercontent.com/aida/ALJJyrBrOzStQyhBr-qYGRsqbJlbDNt4C_T49P7T-DDAkY9TIr2xTZjXcqgKtyzqgln1Gpw9oMnkTREiaX2zFZEtHn_jhBfRlADZqsABRuO8UtJbH0_6hiyZ-MweV3vxfvfRYGPAIF0c-LLi6waFO_ktqDo5qVUjHTyNnASfCiFCf5E893PBCfVnq1uHjWd17algi6JPzjrNfSr8kJu5Ei1Gx-u3yYW0V1OXG-czsuVoZg01iiL1jqCFAW0qL2Kz'],
+        'Body Care': ['https://lh3.googleusercontent.com/aida/ALJJyrBrOzStQyhBr-qYGRsqbJlbDNt4C_T49P7T-DDAkY9TIr2xTZjXcqgKtyzqgln1Gpw9oMnkTREiaX2zFZEtHn_jhBfRlADZqsABRuO8UtJbH0_6hiyZ-MweV3vxfvfRYGPAIF0c-LLi6waFO_ktqDo5qVUjHTyNnASfCiFCf5E893PBCfVnq1uHjWd17algi6JPzjrNfSr8kJu5Ei1Gx-u3yYW0V1OXG-czsuVoZg01iiL1jqCFAW0qL2Kz', 'https://lh3.googleusercontent.com/aida/ALJJyrBuRqArmd-fuI7Jd0aPyMDFVWZWBRgMrgiIxwtPNcLS1Ogus20o3CTzIT4KDEbrjej2dfdpVMkQG_4TB_0UKQ0AdeotdyRH73dPH1cbj-IGCz4cuC0l5VjavzQFA24sGErWUgxdnq4fOysWhSfC4OeRarBMkVesEQaC-Hrrz7nxk0uSDmKWoV6uSZqQN3iTezkl6ZAxDyjZdFkG1ISoM0YOy2WFQxoJ7RWvJoVABmDwyWfCN_UE8onq_vQ'],
+        Fragrance: ['https://lh3.googleusercontent.com/aida/ALJJyrBHg4UH1heERmKsUPSWGv8JYjmLIt_37mTQBbcSR14Y8C-dDv6q4DHLuWR0H9Uz0gah9oj-lBGAvf5MfzOZ-E4Hm_12XZvGkBASfPpdXLaU9nI3ilyna5ujJUkRIw7QvoIpgwtfah8Sk3N0TmbMUn71GfMkDkqzsM8HWDZm6fH-WgzAD6I4UgGnU7U-62RNAOnRIXwgts02KZrLsLFiyvoWGMeqIXiHBVZFC5wOeXGoSfLP5Y0aXH2NB9-Bg8md'],
+        'Beauty Accessories': ['https://lh3.googleusercontent.com/aida/ALJJyrB89JDrfPOpOWNCeLflusKnU1LV05BUc4w02ZX_3_IvLtBV6NSMw_GQ3ZLYfqZu7bUIrw2WeK2T9eOlaTViMAr0oCwCXto_qv4zwiuAuvMjQwaZHghGUcfxmId4weMV4QAwOO6HeWrTKLXMMcTLFygB1EO6qw9SnU9ZjXXBvSdAFV3E7vOB_U_fMcJueC7LkA0nNoYK1FjCjVYT5L2q2Bo13g1YXHWUQUMnyfm6gpRTDUG8wHthZL1eusLC7jjA']
+      };
+
+      const NAMES = {
+        Skincare: ['Vitamin C Face Serum', 'Hyaluronic Acid Serum', 'Niacinamide 10% Serum', 'Gentle Oat Face Cleanser', 'Hydrating Barrier Moisturizer', 'Botanical Sunscreen SPF 50', 'Soothing Aloe Vera Gel', 'Damask Rose Water Toner', 'Peptide Under Eye Cream', 'Kaolin Clay Face Mask', 'Squalane Facial Oil', 'Salicylic Pore Clarifying Gel'],
+        Makeup: ['Silk Skin Liquid Foundation', 'Velvet Matte Lipstick — Dusty Rose', 'Botanical Lip Gloss — Nude Petal', 'Soft Pinch Liquid Blush', 'Radiant Cream Concealer', 'Velvet Matte Compact Powder', 'Botanical Volume Mascara', 'Precision Ink Eyeliner', 'Rosewood 9-Pan Eyeshadow Palette', 'Dewy Makeup Setting Spray', 'Satin Lip Liner — Chai', 'Baked Mineral Highlighter'],
+        Haircare: ['Argan & Olive Hair Serum', 'Keratin Repair Hair Mask', 'Botanical Rosemary Shampoo', 'Silk Moisture Conditioner', 'Amla & Almond Hair Oil', 'Leave-In Curl Cream', 'Scalp Detox Tonic', 'Heat Protectant Mist'],
+        'Body Care': ['Whipped Shea Body Butter', 'Coffee & Almond Body Scrub', 'Rose & Shea Hand Cream', 'Chamomile Body Wash', 'Nourishing Body Lotion', 'Lavender Sleep Body Mist', 'Vitamin E Cuticle Oil'],
+        Fragrance: ['Sage & Peony Eau de Parfum', 'Rosewater Body Mist', 'Citrus Blossom Fresh Fragrance', 'Warm Vanilla Everyday Perfume', 'Jasmine Night Eau de Toilette', 'White Musk Mist'],
+        'Beauty Accessories': ['5-Piece Pro Makeup Brush Set', 'Cloud Soft Beauty Blender Trio', 'Quilted Linen Cosmetic Pouch', 'Jade & Rose Quartz Facial Roller', 'Silicone Cleansing Pad', 'Travel Brush Roll', 'Silk Satin Hair Scrunchies']
+      };
+
+      const PRODUCTS = [];
+      let idx = 1;
+      Object.keys(NAMES).forEach(cat => {
+        NAMES[cat].forEach((name, i) => {
+          const basePrice = 2000 + ((idx * 175) % 2800);
+          const hasDiscount = idx % 3 === 0;
+          PRODUCTS.push({
+            id: 'gg-' + String(idx).padStart(2, '0'),
+            name,
+            brand: 'Glow And Glam',
+            category: cat,
+            price: basePrice,
+            oldPrice: hasDiscount ? basePrice + 450 : null,
+            rating: Number((4.5 + ((idx % 5) * 0.1)).toFixed(1)),
+            reviews: 34 + (idx * 7) % 180,
+            inStock: idx !== 19 && idx !== 41,
+            isNew: idx % 4 === 0,
+            popularity: 100 - idx,
+            img: IMGS[cat][i % IMGS[cat].length]
+          });
+          idx++;
+        });
+      });
+
+      function safeRead(key, fallback) {
+        try { const r = localStorage.getItem(key); return r ? JSON.parse(r) : fallback; } catch (e) { return fallback; }
+      }
+      function safeWrite(key, val) {
+        try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
+      }
+
+      let cart = safeRead('gg_cart', [{ id: 'gg-01', name: 'Vitamin C Face Serum', price: 2175, qty: 1, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD8WO6wwj9lVC_kCdaMDf60jPX7lqIk7B-nCq-n5AdHyisDSWFbIkelx9EnA9jeKtdaUlPDPThFYQfgOx0XWWhmxxdzQx1fTf4Uik6HOzeNCOZtnCrCeAMt5zsvyCkVIR6Pwcc-e5hBKHc1WvoVvotgv1tK6bPNS0ZxzUfDAyEzJcxZbUR5-Emh-Oa0v3Vf2_DDChdZMOBsjE7q4vK7mw2tNpt96COpfH0O2jh3qnr5wlq-piFbx1uZ02U9lCmT' }]);
+      let wishlist = safeRead('gg_wishlist', ['gg-04', 'gg-10']);
+      let visibleLimit = 12;
+
+      const params = new URLSearchParams(window.location.search);
+      if (params.get('category')) document.getElementById('categoryFilter').value = params.get('category');
+      if (params.get('q')) document.getElementById('searchInput').value = params.get('q');
+      if (params.get('sort')) document.getElementById('sortSelect').value = params.get('sort');
+
+      function updateNavCounts() {
+        document.getElementById('navCartCount').textContent = cart.reduce((s, x) => s + (x.qty || 1), 0);
+        document.getElementById('navWishlistCount').textContent = wishlist.length;
+      }
+
+      function showToast(msg) {
+        const t = document.getElementById('toast');
+        t.textContent = msg;
+        t.classList.remove('hidden');
+        clearTimeout(window.__ggToastTimer);
+        window.__ggToastTimer = setTimeout(() => t.classList.add('hidden'), 2200);
+      }
+
+      function renderCatalog() {
+        const q = document.getElementById('searchInput').value.trim().toLowerCase();
+        const cat = document.getElementById('categoryFilter').value;
+        const priceRange = document.getElementById('priceFilter').value;
+        const minRating = parseFloat(document.getElementById('ratingFilter').value);
+        const inStockOnly = document.getElementById('inStockOnly').checked;
+        const sort = document.getElementById('sortSelect').value;
+
+        let list = PRODUCTS.filter(p => {
+          if (q && !p.name.toLowerCase().includes(q) && !p.category.toLowerCase().includes(q) && !p.brand.toLowerCase().includes(q)) return false;
+          if (cat !== 'All' && p.category !== cat) return false;
+          if (priceRange === 'under-2500' && p.price > 2500) return false;
+          if (priceRange === '2500-3500' && (p.price < 2500 || p.price > 3500)) return false;
+          if (priceRange === 'over-3500' && p.price < 3500) return false;
+          if (p.rating < minRating) return false;
+          if (inStockOnly && !p.inStock) return false;
+          return true;
+        });
+
+        if (sort === 'price-asc') list.sort((a, b) => a.price - b.price);
+        else if (sort === 'price-desc') list.sort((a, b) => b.price - a.price);
+        else if (sort === 'newest') list.sort((a, b) => (b.isNew ? 1 : 0) - (a.isNew ? 1 : 0));
+        else list.sort((a, b) => b.popularity - a.popularity);
+
+        const shown = list.slice(0, visibleLimit);
+        document.getElementById('productCountIndicator').textContent = `Showing ${shown.length} of ${list.length} products`;
+        document.getElementById('activeFilterLabel').textContent = cat === 'All' ? 'All Beauty Categories' : cat;
+
+        const grid = document.getElementById('catalogGrid');
+        const empty = document.getElementById('emptyState');
+        const loadWrap = document.getElementById('loadMoreWrap');
+
+        if (list.length === 0) {
+          grid.innerHTML = '';
+          empty.classList.remove('hidden');
+          loadWrap.classList.add('hidden');
+          return;
+        }
+        empty.classList.add('hidden');
+        loadWrap.classList.toggle('hidden', shown.length >= list.length);
+
+        grid.innerHTML = shown.map(p => {
+          const wished = wishlist.includes(p.id);
+          return `
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between h-full transition-shadow duration-surface-enter hover:shadow-md">
+              <div>
+                <div class="relative bg-light-surface-container-low">
+                  <a href="../product-details/ProductDetails.html?id=${p.id}">
+                    <img src="${p.img}" alt="${p.name}" class="w-full h-52 object-cover">
+                  </a>
+                  ${p.oldPrice ? `<span class="absolute top-3 left-3 inline-flex items-center rounded-full bg-light-tertiary-container px-2.5 py-0.5 text-light-on-tertiary-container font-body text-label-sm">Sale</span>` : ''}
+                  ${!p.inStock ? `<span class="absolute bottom-3 left-3 inline-flex items-center rounded-full bg-light-surface-container-high px-2.5 py-0.5 text-light-on-surface-variant font-body text-label-sm">Out of Stock</span>` : ''}
+                  <button type="button" data-wish="${p.id}" aria-label="Toggle wishlist" class="absolute top-3 right-3 inline-flex h-9 w-9 items-center justify-center rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+                    <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' ${wished ? 1 : 0};" aria-hidden="true">favorite</span>
+                  </button>
+                </div>
+                <div class="p-4 flex flex-col gap-1.5">
+                  <span class="font-body text-label-sm text-light-secondary uppercase">${p.category}</span>
+                  <a href="../product-details/ProductDetails.html?id=${p.id}" class="font-body text-title-md text-light-on-surface hover:text-light-secondary">${p.name}</a>
+                  <div class="flex items-center gap-1 text-light-secondary font-body text-label-md">
+                    <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="tabular-nums">${p.rating} (${p.reviews})</span>
+                  </div>
+                  <div class="flex items-baseline gap-2 pt-1 tabular-nums">
+                    <span class="font-body text-title-lg text-light-on-surface">Rs. ${p.price.toLocaleString()}</span>
+                    ${p.oldPrice ? `<span class="font-body text-body-md text-light-on-surface-variant line-through">Rs. ${p.oldPrice.toLocaleString()}</span>` : ''}
+                  </div>
+                </div>
+              </div>
+              <footer class="p-4 pt-0">
+                <button type="button" data-add="${p.id}" ${!p.inStock ? 'disabled' : ''} class="w-full inline-flex items-center justify-center gap-1.5 rounded-full ${p.inStock ? 'bg-light-primary text-light-on-primary hover:bg-light-secondary' : 'bg-light-surface-container-high text-light-outline cursor-not-allowed'} px-4 py-2.5 font-body text-label-lg transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+                  <span>${p.inStock ? 'Add to Cart' : 'Out of Stock'}</span>
+                </button>
+              </footer>
+            </article>
+          `;
+        }).join('');
+
+        grid.querySelectorAll('[data-add]').forEach(btn => {
+          btn.onclick = () => {
+            const p = PRODUCTS.find(x => x.id === btn.getAttribute('data-add'));
+            if (!p) return;
+            const existing = cart.find(x => x.id === p.id);
+            if (existing) existing.qty += 1;
+            else cart.push({ id: p.id, name: p.name, price: p.price, qty: 1, img: p.img });
+            safeWrite('gg_cart', cart);
+            updateNavCounts();
+            showToast('Added ' + p.name + ' to cart');
+          };
+        });
+
+        grid.querySelectorAll('[data-wish]').forEach(btn => {
+          btn.onclick = () => {
+            const id = btn.getAttribute('data-wish');
+            if (wishlist.includes(id)) wishlist = wishlist.filter(x => x !== id);
+            else wishlist.push(id);
+            safeWrite('gg_wishlist', wishlist);
+            updateNavCounts();
+            renderCatalog();
+          };
+        });
+      }
+
+      function clearAll() {
+        document.getElementById('searchInput').value = '';
+        document.getElementById('categoryFilter').value = 'All';
+        document.getElementById('priceFilter').value = 'all';
+        document.getElementById('ratingFilter').value = '0';
+        document.getElementById('inStockOnly').checked = false;
+        visibleLimit = 12;
+        renderCatalog();
+      }
+
+      ['searchInput', 'categoryFilter', 'priceFilter', 'ratingFilter', 'inStockOnly', 'sortSelect'].forEach(id => {
+        document.getElementById(id).addEventListener('input', () => { visibleLimit = 12; renderCatalog(); });
+        document.getElementById(id).addEventListener('change', () => { visibleLimit = 12; renderCatalog(); });
+      });
+
+      document.getElementById('loadMoreBtn').onclick = () => { visibleLimit += 12; renderCatalog(); };
+      document.getElementById('clearFiltersBtn').onclick = clearAll;
+      document.getElementById('emptyClearBtn').onclick = clearAll;
+      document.getElementById('mobileMenuBtn').onclick = () => document.getElementById('mobileMenuPanel').classList.toggle('hidden');
+
+      updateNavCounts();
+      renderCatalog();
+    })();
+  </script>
+
+
+</body></html>

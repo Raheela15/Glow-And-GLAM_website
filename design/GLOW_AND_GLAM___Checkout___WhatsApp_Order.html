@@ -1,0 +1,319 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout &amp; WhatsApp Order — GLOW AND GLAM</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ef5294afdbee5ffa===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'soft-sage-green': '#8A9A78',
+        'soft-beige': '#E9DFD0',
+        'warm-cream': '#FAF8F2',
+        'deep-forest-green': '#26382D',
+        'muted-olive': '#B4BE9D',
+        'dusty-rose': '#D9B7AE',
+        'accent': '#D9B7AE',
+        'success': '#3D4B2F',
+        'warning': '#8C6239',
+        'light-primary': '#26382D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D7E8C2',
+        'light-on-primary-container': '#131F07',
+        'light-secondary': '#546345',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E9DFD0',
+        'light-on-secondary-container': '#26382D',
+        'light-tertiary': '#735851',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE8',
+        'light-on-tertiary-container': '#2A1711',
+        'light-surface': '#FAF8F2',
+        'light-on-surface': '#26382D',
+        'light-on-surface-variant': '#45483F',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F1EB',
+        'light-surface-container': '#E9DFD0',
+        'light-surface-container-high': '#E1E4D8',
+        'light-outline': '#75786E',
+        'light-outline-variant': '#C5C8BC',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@500;600;700&amp;family=Lato:wght@400;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface">
+
+    <!-- Focused Task Flow Header -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-4 lg:px-page-margin h-16 flex items-center justify-between gap-4">
+        <a href="../cart/ShoppingCart.html" class="inline-flex items-center gap-2 font-body text-label-lg text-light-on-surface hover:text-light-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+          <span>Back to Cart</span>
+        </a>
+        <a href="../home/Home.html" class="font-headline text-headline-sm text-light-on-surface">GLOW AND GLAM</a>
+        <a href="https://wa.me/923098205388?text=Hello%20GLOW%20AND%20GLAM!%20I%20need%20help%20with%20checkout." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-light-primary px-4 py-1.5 text-light-primary font-body text-label-md hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chat</span>
+          <span class="hidden sm:inline">Contact Us on WhatsApp</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1280px] w-full mx-auto px-4 lg:px-page-margin py-8 lg:py-12">
+      <div class="mb-8">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Checkout &amp; WhatsApp Order</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant">Complete your delivery details below, then review and send your order directly on WhatsApp (03098205388).</p>
+      </div>
+
+      <form id="checkoutForm" class="grid grid-cols-1 lg:grid-cols-12 gap-8" novalidate>
+        <!-- Customer Information Form -->
+        <div class="lg:col-span-7 flex flex-col gap-6 rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-6">
+          <h2 class="font-headline text-headline-sm text-light-on-surface">Delivery Information</h2>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-body text-label-md text-light-on-surface">Full Name *</span>
+              <input id="fullName" type="text" required placeholder="Ayesha Khan" class="rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-body text-label-md text-light-on-surface">Phone Number *</span>
+              <input id="phone" type="tel" inputmode="numeric" required placeholder="03001234567" class="rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-body text-label-md text-light-on-surface">Email Address *</span>
+              <input id="email" type="email" required placeholder="ayesha@example.com" class="rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-body text-label-md text-light-on-surface">City *</span>
+              <input id="city" type="text" required placeholder="Lahore / Karachi / Islamabad" class="rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-body text-label-md text-light-on-surface">Complete Delivery Address *</span>
+            <textarea id="address" rows="3" required placeholder="House #, Street, Sector / Block, Landmark" class="rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-body text-label-md text-light-on-surface">Additional Order Notes (Optional)</span>
+            <input id="notes" type="text" placeholder="Preferred delivery time or gift note" class="rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <div class="flex flex-col gap-2 pt-2 border-t border-light-outline-variant">
+            <span class="font-body text-label-md text-light-on-surface">Payment Method</span>
+            <label class="flex items-center gap-3 rounded border border-light-primary bg-light-surface-container-low p-3.5 cursor-pointer">
+              <input type="radio" name="paymentMethod" value="Cash on Delivery" checked class="text-light-primary focus:ring-light-primary">
+              <div>
+                <span class="font-body text-title-md text-light-on-surface block">Cash on Delivery (COD)</span>
+                <span class="font-body text-body-md text-light-on-surface-variant">Pay in cash when your parcel arrives anywhere in Pakistan.</span>
+              </div>
+            </label>
+          </div>
+
+          <p id="formError" class="hidden font-body text-body-md text-light-error" role="alert"></p>
+        </div>
+
+        <!-- Order Summary & WhatsApp Action -->
+        <aside class="lg:col-span-5 flex flex-col gap-5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-6 self-start">
+          <h2 class="font-headline text-headline-sm text-light-on-surface">Order Summary</h2>
+          <div id="orderItems" class="flex flex-col gap-3 border-b border-light-outline-variant pb-4"></div>
+
+          <div class="flex flex-col gap-2 tabular-nums">
+            <div class="flex justify-between font-body text-body-md">
+              <span class="text-light-on-surface-variant">Subtotal</span>
+              <span id="coSubtotal" class="font-bold">Rs. 0</span>
+            </div>
+            <div class="flex justify-between font-body text-body-md">
+              <span class="text-light-on-surface-variant">Delivery Charges</span>
+              <span id="coDelivery">Rs. 0</span>
+            </div>
+            <div class="flex justify-between font-body text-title-lg pt-2 border-t border-light-outline-variant">
+              <span>Grand Total</span>
+              <span id="coTotal">Rs. 0</span>
+            </div>
+          </div>
+
+          <button type="submit" class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-light-primary px-6 py-3.5 text-light-on-primary font-body text-label-lg hover:bg-light-secondary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chat</span>
+            <span>Place Order on WhatsApp</span>
+          </button>
+
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            Clicking above opens WhatsApp with your pre-filled order message for review. Your order is finalized once you send the message in WhatsApp.
+          </p>
+
+          <!-- Live Preview of Generated WhatsApp Message -->
+          <div id="waPreviewBox" class="hidden rounded bg-light-surface-container-low border border-light-outline-variant p-4 flex flex-col gap-2">
+            <span class="font-body text-label-md text-light-secondary uppercase">WhatsApp Message Ready to Send</span>
+            <pre id="waPreviewText" class="font-mono text-mono-sm text-light-on-surface whitespace-pre-wrap"></pre>
+            <a id="waDirectLink" href="#" target="_blank" rel="noopener noreferrer" class="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-light-secondary px-5 py-2.5 text-light-on-secondary font-body text-label-lg">
+              <span>Open WhatsApp Now</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+            </a>
+          </div>
+        </aside>
+      </form>
+    </main>
+
+    <footer class="bg-light-primary text-light-on-primary border-t border-light-outline-variant mt-12">
+      <div class="max-w-[1280px] mx-auto px-4 lg:px-page-margin py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <span class="font-headline text-headline-sm">GLOW AND GLAM — Glow Naturally. Shine Beautifully.</span>
+        <div class="flex items-center gap-4 font-body text-body-md text-light-primary-container">
+          <a href="mailto:raheelarani686@gmail.com" class="hover:underline">raheelarani686@gmail.com</a>
+          <span>|</span>
+          <span>WhatsApp: 03098205388</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script data-stitch-original-script="523f6da4adbce1ea===../../images/prod_vitamin_c_serum.jpg|||f70387c28b863297===../../images/prod_matte_lipstick.jpg">
+    (function () {
+      function safeRead(key, fallback) { try { const r = localStorage.getItem(key); return r ? JSON.parse(r) : fallback; } catch (e) { return fallback; } }
+
+      const cart = safeRead('gg_cart', [
+        { id: 'gg-01', name: 'Vitamin C Glow Serum', price: 2450, qty: 1, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD8WO6wwj9lVC_kCdaMDf60jPX7lqIk7B-nCq-n5AdHyisDSWFbIkelx9EnA9jeKtdaUlPDPThFYQfgOx0XWWhmxxdzQx1fTf4Uik6HOzeNCOZtnCrCeAMt5zsvyCkVIR6Pwcc-e5hBKHc1WvoVvotgv1tK6bPNS0ZxzUfDAyEzJcxZbUR5-Emh-Oa0v3Vf2_DDChdZMOBsjE7q4vK7mw2tNpt96COpfH0O2jh3qnr5wlq-piFbx1uZ02U9lCmT' },
+        { id: 'gg-05', name: 'Velvet Matte Lipstick — Dusty Rose', price: 2100, qty: 2, img: 'https://lh3.googleusercontent.com/aida/ALJJyrB_ud2mJ341SUPcDcRpxQDBftSnP2_kT8okZL1aEV2VBO6DUGg9ltYyOQle3ZRVl_YNk9lQH_Oc9ngUYYoH0q12zNmStAW8pWhBLwJzwUirZaI5cITKnvkUVrSNU6VsWN_u6QwAh_1lKCGEnHu2KrNb0hC6BagR2ZASyaQXQWN5ttG1ppg69hzRW4wreSOagJTj6uGPM_jYozEMev3SFR_3IDqigl_vUXEKsdVLDCLsyUv34Q9qWc2TJ09xISeo' }
+      ]);
+
+      const itemsEl = document.getElementById('orderItems');
+      const subtotal = cart.reduce((s, x) => s + x.price * x.qty, 0);
+      const delivery = subtotal === 0 ? 0 : (subtotal >= 3000 ? 0 : 250);
+      const total = subtotal + delivery;
+
+      itemsEl.innerHTML = cart.map(item => `
+        <div class="flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <img src="${item.img}" alt="${item.name}" class="w-12 h-12 rounded object-cover border border-light-outline-variant">
+            <div>
+              <p class="font-body text-body-md text-light-on-surface font-bold">${item.name}</p>
+              <p class="font-body text-label-md text-light-on-surface-variant tabular-nums">Qty: ${item.qty} &times; Rs. ${item.price.toLocaleString()}</p>
+            </div>
+          </div>
+          <span class="font-body text-body-md font-bold tabular-nums">Rs. ${(item.price * item.qty).toLocaleString()}</span>
+        </div>
+      `).join('');
+
+      document.getElementById('coSubtotal').textContent = 'Rs. ' + subtotal.toLocaleString();
+      document.getElementById('coDelivery').textContent = delivery === 0 ? 'Free' : 'Rs. ' + delivery.toLocaleString();
+      document.getElementById('coTotal').textContent = 'Rs. ' + total.toLocaleString();
+
+      document.getElementById('checkoutForm').onsubmit = function (e) {
+        e.preventDefault();
+        const err = document.getElementById('formError');
+        const fullName = document.getElementById('fullName').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const city = document.getElementById('city').value.trim();
+        const address = document.getElementById('address').value.trim();
+        const notes = document.getElementById('notes').value.trim();
+        const payment = document.querySelector('input[name="paymentMethod"]:checked').value;
+
+        if (!fullName || !phone || !email || !city || !address) {
+          err.textContent = 'Please fill in all required delivery fields (Name, Phone, Email, City, and Address).';
+          err.classList.remove('hidden');
+          return;
+        }
+        err.classList.add('hidden');
+
+        const lines = [
+          '*NEW ORDER — GLOW AND GLAM*',
+          '',
+          '*Customer Details:*',
+          'Name: ' + fullName,
+          'Phone: ' + phone,
+          'Email: ' + email,
+          'City: ' + city,
+          'Address: ' + address,
+          notes ? 'Notes: ' + notes : null,
+          'Payment Method: ' + payment,
+          '',
+          '*Order Items:*',
+          ...cart.map(x => `- ${x.name} (x${x.qty}) — Rs. ${(x.price * x.qty).toLocaleString()}`),
+          '',
+          'Subtotal: Rs. ' + subtotal.toLocaleString(),
+          'Delivery: ' + (delivery === 0 ? 'Free' : 'Rs. ' + delivery.toLocaleString()),
+          '*Grand Total: Rs. ' + total.toLocaleString() + '*'
+        ].filter(Boolean).join('\n');
+
+        const waUrl = 'https://wa.me/923098205388?text=' + encodeURIComponent(lines);
+        document.getElementById('waPreviewText').textContent = lines;
+        document.getElementById('waDirectLink').href = waUrl;
+        document.getElementById('waPreviewBox').classList.remove('hidden');
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+      };
+    })();
+  </script>
+
+
+</body></html>

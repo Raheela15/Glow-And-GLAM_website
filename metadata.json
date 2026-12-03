@@ -1,0 +1,6 @@
+{
+  "name": "GLOW AND GLAM — Botanical Beauty & Skincare Store",
+  "description": "GLOW AND GLAM — Glow Naturally. Shine Beautifully. Modern, affordable skincare, makeup, haircare, body care, and fragrance essentials across Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
