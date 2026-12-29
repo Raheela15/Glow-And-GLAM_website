@@ -5,6 +5,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import express from 'express';
 import type { Request, Response, NextFunction } from 'express';
+import { clerkClient, clerkMiddleware, getAuth } from '@clerk/express';
 import {
   generateNextProductId,
   readCatalogStore,
@@ -26,6 +27,11 @@ const __dirname = path.dirname(__filename);
 
 const PORT = Number(process.env.PORT) || 3000;
 const SESSION_SECRET = process.env.SESSION_SECRET || crypto.randomBytes(32).toString('hex');
+const CLERK_SECRET_KEY = process.env.CLERK_SECRET_KEY;
+const CLERK_PUBLISHABLE_KEY =
+  process.env.CLERK_PUBLISHABLE_KEY ||
+  process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY ||
+  process.env.VITE_CLERK_PUBLISHABLE_KEY;
 const DATA_DIR = path.resolve(__dirname, '.data');
 const STORE_FILE = path.resolve(DATA_DIR, 'store.json');
 
@@ -53,6 +59,7 @@ interface DeliveryAddress {
 
 interface StoredUser {
   id: string;
+  clerkUserId?: string;
   role: UserRole;
   fullName: string;
   email: string;
@@ -397,7 +404,11 @@ function handleDbErrorResponse(res: Response, err: unknown): boolean {
   return false;
 }
 
-function requireCustomerAuth(req: AuthenticatedRequest, res: Response, next: NextFunction): void {
+async function requireCustomerAuth(
+  req: AuthenticatedRequest,
+  res: Response,
+  next: NextFunction
+): Promise<void> {
   const { token, viaCookie } = extractSessionToken(req, CUSTOMER_COOKIE);
   if (!token) {
     res.status(401).json({
@@ -416,37 +427,128 @@ function requireCustomerAuth(req: AuthenticatedRequest, res: Response, next: Nex
     return;
   }
 
-  const decoded = verifyToken(token);
-  if (!decoded.ok) {
-    clearSessionCookie(res, CUSTOMER_COOKIE);
-    res.status(401).json({
-      code: decoded.expired ? 'SESSION_EXPIRED' : 'UNAUTHORIZED_ACCESS',
-      error: decoded.expired
-        ? 'Session expired. Please sign in again.'
-        : 'Invalid session. Please sign in again.',
-    });
-    return;
-  }
-
-  if (decoded.role !== 'customer') {
-    res.status(401).json({
-      code: 'UNAUTHORIZED_ACCESS',
-      error: 'Customer account required for this route.',
-    });
-    return;
-  }
-
   try {
-    const store = readStore();
-    const user = store.users.find((u) => u.id === decoded.sub && u.role === 'customer');
-    if (!user) {
+    const decoded = verifyToken(token);
+    if (decoded.ok) {
+      if (decoded.role !== 'customer') {
+        res.status(401).json({
+          code: 'UNAUTHORIZED_ACCESS',
+          error: 'Customer account required for this route.',
+        });
+        return;
+      }
+
+      const store = readStore();
+      const user = store.users.find((u) => u.id === decoded.sub && u.role === 'customer');
+      if (!user) {
+        clearSessionCookie(res, CUSTOMER_COOKIE);
+        res.status(401).json({
+          code: 'UNAUTHORIZED_ACCESS',
+          error: 'Customer account not found.',
+        });
+        return;
+      }
+      req.authUser = user;
+      next();
+      return;
+    }
+
+    if (decoded.expired) {
       clearSessionCookie(res, CUSTOMER_COOKIE);
       res.status(401).json({
-        code: 'UNAUTHORIZED_ACCESS',
-        error: 'Customer account not found.',
+        code: 'SESSION_EXPIRED',
+        error: 'Session expired. Please sign in again.',
       });
       return;
     }
+
+    if (!CLERK_SECRET_KEY || !CLERK_PUBLISHABLE_KEY) {
+      res.status(503).json({
+        code: 'CLERK_NOT_CONFIGURED',
+        error: 'Customer authentication is not configured on the server.',
+      });
+      return;
+    }
+
+    const { userId } = getAuth(req);
+    if (!userId) {
+      res.status(401).json({
+        code: 'UNAUTHORIZED_ACCESS',
+        error: 'Invalid session. Please sign in again.',
+      });
+      return;
+    }
+
+    const clerkUser = await clerkClient.users.getUser(userId);
+    const primaryEmail = clerkUser.primaryEmailAddress;
+    const email = primaryEmail?.emailAddress.trim().toLowerCase() || '';
+    if (!primaryEmail || primaryEmail.verification?.status !== 'verified' || !isValidEmail(email)) {
+      res.status(403).json({
+        code: 'VERIFIED_EMAIL_REQUIRED',
+        error: 'Verify your primary email address before using your customer account.',
+      });
+      return;
+    }
+    if (email === INITIAL_ADMIN_EMAIL) {
+      res.status(403).json({
+        code: 'USE_ADMIN_PORTAL',
+        error: 'Administrator accounts must use the dedicated Admin Login.',
+      });
+      return;
+    }
+
+    const store = readStore();
+    const existingByClerkId = store.users.find((u) => u.clerkUserId === userId);
+    const existingByEmail = store.users.find((u) => u.email.trim().toLowerCase() === email);
+    if (existingByEmail?.role === 'admin' || existingByClerkId?.role === 'admin') {
+      res.status(403).json({
+        code: 'USE_ADMIN_PORTAL',
+        error: 'Administrator accounts must use the dedicated Admin Login.',
+      });
+      return;
+    }
+    if (existingByClerkId && existingByEmail && existingByClerkId.id !== existingByEmail.id) {
+      res.status(409).json({
+        code: 'ACCOUNT_LINK_CONFLICT',
+        error: 'This verified email is already linked to a different customer account.',
+      });
+      return;
+    }
+    if (existingByEmail?.clerkUserId && existingByEmail.clerkUserId !== userId) {
+      res.status(409).json({
+        code: 'ACCOUNT_LINK_CONFLICT',
+        error: 'This customer account is already linked to a different Clerk user.',
+      });
+      return;
+    }
+
+    let user = existingByClerkId || existingByEmail;
+    if (!user) {
+      const fullName = clerkUser.fullName?.trim() || email.split('@')[0];
+      const phone = clerkUser.primaryPhoneNumber?.phoneNumber || '';
+      user = {
+        id: `usr_${crypto.randomUUID()}`,
+        clerkUserId: userId,
+        role: 'customer',
+        fullName,
+        email,
+        phone,
+        passwordHash: '',
+        deliveryAddress: { fullName, phone, city: '', address: '', postalCode: '' },
+        createdAt: new Date().toISOString(),
+      };
+      store.users.push(user);
+      writeStore(store);
+    } else if (user.clerkUserId !== userId || user.email !== email) {
+      const linkedUser: StoredUser = { ...user, clerkUserId: userId, email };
+      user = linkedUser;
+      const linkedUserId = linkedUser.id;
+      store.users = store.users.map((storedUser) =>
+        storedUser.id === linkedUserId ? linkedUser : storedUser
+      );
+      writeStore(store);
+    }
+
     req.authUser = user;
     next();
   } catch (err) {
@@ -540,6 +642,14 @@ async function startServer() {
   const app = express();
   app.set('trust proxy', 1);
   app.use(express.json({ limit: '10mb' }));
+  if (CLERK_SECRET_KEY && CLERK_PUBLISHABLE_KEY) {
+    app.use(
+      clerkMiddleware({
+        secretKey: CLERK_SECRET_KEY,
+        publishableKey: CLERK_PUBLISHABLE_KEY,
+      })
+    );
+  }
 
   // ===================== CUSTOMER AUTHENTICATION =====================
 
